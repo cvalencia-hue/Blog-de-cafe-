@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pagegear-crm": {
+      "command": "node",
+      "args": ["crm-mcp-bridge.mjs"],
+      "env": {
+        "CRM_MCP_URL": "https://www.exus.com.co/es/api-crm-mcp",
+        "CRM_MCP_TOKEN": "${CRM_MCP_TOKEN}"
+      }
+    }
+  }
+}
